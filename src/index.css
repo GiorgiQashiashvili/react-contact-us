@@ -1,0 +1,97 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.main-content {
+    min-height: 100vh;
+    min-width: 100vw;
+    background-color: rgb(193, 248, 193);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+form {
+    background-color: white;
+    border-radius: 8px;
+    padding: 20px;
+    width: 600px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+h1 {
+    font-size: 26px;
+}
+
+.input-container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.input-container input[type="text"],
+.input-container textarea {
+    border: 1px solid #eee;
+    padding-left: 10px;
+    height: 40px;
+    border-radius: 8px;
+    outline: none;
+}
+
+.input-container label {
+    font-size: 15px;
+    color: gray;
+    padding-bottom: 10px;
+}
+
+.input-container textarea {
+    padding: 10px;
+    min-height: 160px;
+}
+
+.flex-box {
+    display: flex;
+    gap: 20px;
+}
+
+.radio-button-wrapper {
+    border: 1px solid #eee;
+    padding-left: 10px;
+    height: 40px;
+    border-radius: 8px;
+    outline: none;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.radio-button-wrapper label {
+    padding-bottom: 0;
+}
+
+.items-end {
+    align-items: end;
+}
+
+.checkbox-wrapper {
+    align-items: center;
+    color: gray;
+}
+
+.checkbox-wrapper label {
+    padding-bottom: 0px;
+}
+
+.button {
+    padding: 15px 20px;
+    background-color: green;
+    color: white;
+    border: none;
+    width: 100%;
+    border-radius: 8px;
+    cursor: pointer;
+}
