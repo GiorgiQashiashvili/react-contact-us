@@ -6,6 +6,18 @@ import Textarea from "./components/Textarea"
 
 function App() {
 
+  const handleClick = (e) => {
+    e.preventDefault()
+      window.alert("Your message has been sent successfully!")
+  
+
+    setTimeout(() => {
+      window.location.reload();
+    }, 100); 
+
+  };
+
+
   return (
     <div className='main-content'>
 
@@ -27,7 +39,7 @@ function App() {
         <Textarea label={"Message *"} />
 
         <Checkbox checkboxlabelText={"I Agree Terms of Use And Policy"} />
-        <Button text={"submit"} />
+        <Button onClick={handleClick} text={"submit"} />
       </form>
     </div>
   )
